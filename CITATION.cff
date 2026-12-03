@@ -1,7 +1,9 @@
 cff-version: 1.2.0
 message: "Se usar este material, por favor cite."
-title: "graph4spo  RAG sobre SharePoint Online"
+title: "graph4spo: RAG sobre SharePoint Online"
 type: software
+version: "1.0.0"
+license: MIT
 authors:
   - given-names: Ednei
     family-names: Monteiro
